@@ -1,0 +1,6 @@
+{
+  "id": "reference_healthy",
+  "vehicle": "Peugeot 308 1.6 HDi 110 FAP",
+  "engine": "DV6TED4 (9HZ), 110 ch",
+  "description": "Enregistrement de référence d'un moteur sain, même protocole d'essai que les cas. Sert de point de comparaison."
+}

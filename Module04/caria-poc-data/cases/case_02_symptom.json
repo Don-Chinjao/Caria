@@ -1,0 +1,20 @@
+{
+  "case_id": "case_02",
+  "vehicle": {
+    "model": "Citroën C4 1.6 HDi 110 FAP",
+    "engine": "DV6TED4 (9HZ), 110 ch",
+    "year": 2008,
+    "mileage_km": 187000
+  },
+  "customer_complaint": "Perte de puissance à l'accélération, sifflement sous charge et un peu de fumée noire. Parfois le voyant moteur s'allume et la voiture reste bridée jusqu'au prochain démarrage.",
+  "when_it_happens": "En accélération franche, à partir d'environ 2000 tr/min.",
+  "dtcs": [
+    {
+      "code": "P0299",
+      "description": "Pression de suralimentation trop faible",
+      "status": "mémorisé"
+    }
+  ],
+  "recording": "case_02_live_data.csv",
+  "test_protocol": "Ralenti moteur chaud, montée et maintien à 2500 tr/min à vide, retour au ralenti, puis essai routier en 3e : stabilisé à 1500 tr/min puis pleine charge jusqu'à 4000 tr/min, puis lever de pied."
+}

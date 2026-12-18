@@ -1,0 +1,31 @@
+column,label_fr,unit,kind,description
+time_s,Temps,s,état,Temps depuis le début de l'enregistrement (un point toutes les 0,5 s)
+phase,Phase d'essai,-,état,"idle_warm, ramp_up, hold_2500, ramp_down, idle_after, road_cruise_1500, road_full_load, road_lift_off"
+engine_speed_rpm,Régime moteur,tr/min,mesure,Régime moteur mesuré
+idle_speed_setpoint_rpm,Consigne de régime de ralenti,tr/min,consigne,Régime de ralenti demandé par le calculateur
+vehicle_speed_kmh,Vitesse véhicule,km/h,mesure,0 pendant les phases à l'arrêt
+accelerator_pedal_pct,Position pédale d'accélérateur,%,mesure,
+injected_fuel_mg_stroke,Débit injecté,mg/coup,calcul calculateur,Quantité de gazole injectée par cylindre et par cycle (après limiteur de fumée et mode dégradé)
+rail_pressure_setpoint_bar,Consigne de pression rail,bar,consigne,
+rail_pressure_measured_bar,Pression rail mesurée,bar,mesure,
+fuel_pressure_regulator_cmd_pct,Commande du régulateur de débit carburant,%,commande,Plus elle est haute plus le calculateur demande de débit à la pompe haute pression
+boost_pressure_setpoint_mbar,Consigne de pression de suralimentation,mbar (absolue),consigne,
+boost_pressure_measured_mbar,Pression de suralimentation mesurée,mbar (absolue),mesure,
+turbo_actuator_cmd_pct,Commande de l'actionneur turbo (géométrie variable),%,commande,Plus elle est haute plus la géométrie est fermée (plus de pression)
+air_mass_setpoint_kg_h,Consigne de débit d'air,kg/h,consigne,
+air_mass_measured_kg_h,Débit d'air mesuré (débitmètre),kg/h,mesure,
+egr_valve_cmd_pct,Commande de la vanne EGR,%,commande,0 = fermée
+egr_valve_position_pct,Recopie de position de la vanne EGR,%,mesure,Position réelle de la vanne
+coolant_temp_c,Température liquide de refroidissement,°C,mesure,
+intake_air_temp_c,Température d'air d'admission,°C,mesure,
+fuel_temp_c,Température carburant,°C,mesure,
+atmospheric_pressure_mbar,Pression atmosphérique,mbar,mesure,
+exhaust_temp_upstream_dpf_c,Température échappement en amont du FAP,°C,mesure,
+dpf_differential_pressure_mbar,Pression différentielle FAP,mbar,mesure,Écart de pression entre l'entrée et la sortie du filtre à particules
+dpf_soot_load_estimate_pct,Estimation de charge en suies du FAP,%,calcul calculateur,
+injector_correction_cyl1_mm3,Correction de débit injecteur cylindre 1,mm3/coup,calcul calculateur,Significative au ralenti moteur chaud ; figée en dehors du ralenti
+injector_correction_cyl2_mm3,Correction de débit injecteur cylindre 2,mm3/coup,calcul calculateur,Idem
+injector_correction_cyl3_mm3,Correction de débit injecteur cylindre 3,mm3/coup,calcul calculateur,Idem
+injector_correction_cyl4_mm3,Correction de débit injecteur cylindre 4,mm3/coup,calcul calculateur,Idem
+battery_voltage_v,Tension batterie,V,mesure,
+degraded_mode_active,Mode dégradé actif,0/1,état,1 = le calculateur limite la puissance (débit injecté et consigne de suralimentation plafonnés)

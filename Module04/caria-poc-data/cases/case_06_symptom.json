@@ -1,0 +1,20 @@
+{
+  "case_id": "case_06",
+  "vehicle": {
+    "model": "Peugeot 3008 1.6 HDi 112 FAP",
+    "engine": "DV6C (9HR), 112 ch",
+    "year": 2012,
+    "mileage_km": 176000
+  },
+  "customer_complaint": "Message « Système antipollution défaillant », perte de puissance générale. La voiture fait surtout des petits trajets en ville.",
+  "when_it_happens": "Permanent depuis l'apparition du message.",
+  "dtcs": [
+    {
+      "code": "P2463",
+      "description": "Filtre à particules, accumulation de suies",
+      "status": "présent"
+    }
+  ],
+  "recording": "case_06_live_data.csv",
+  "test_protocol": "Ralenti moteur chaud, montée et maintien à 2500 tr/min à vide, retour au ralenti, puis essai routier en 3e : stabilisé à 1500 tr/min puis pleine charge jusqu'à 4000 tr/min, puis lever de pied."
+}

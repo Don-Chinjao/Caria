@@ -1,0 +1,146 @@
+{
+  "case_01": {
+    "fault_key": "maf_drift_low",
+    "fault_fr": "Débitmètre d'air (MAF) encrassé, lit environ 28% trop bas",
+    "part": "Débitmètre d'air",
+    "key_evidence": [
+      "Pleine charge : air mesuré nettement sous la consigne alors que la suralimentation suit sa consigne.",
+      "Ralenti et 2500 tr/min : commande EGR anormalement basse (le calculateur ferme l'EGR pour retrouver l'air qu'il croit manquer).",
+      "Débit injecté plafonné par le limiteur de fumée : manque de puissance sans fumée.",
+      "Pas de code défaut : la dérive reste dans des valeurs plausibles."
+    ],
+    "confirm_test": "Comparer le débit d'air mesuré au ralenti et à 2500 tr/min avec la valeur attendue, débrancher le débitmètre pour voir si le comportement change, ou monter un débitmètre de contrôle.",
+    "plausible_alternatives": [
+      "Fuite d'air entre débitmètre et turbo",
+      "Filtre à air colmaté"
+    ]
+  },
+  "case_02": {
+    "fault_key": "boost_leak",
+    "fault_fr": "Fuite du circuit de suralimentation (durite d'échangeur fendue ou collier desserré)",
+    "part": "Durite / échangeur de suralimentation",
+    "key_evidence": [
+      "Pleine charge : pression de suralimentation mesurée très inférieure à la consigne (écart > 400 mbar).",
+      "Commande turbo à 95% au début de l'accélération puis toujours haute (70 à 85%) : le calculateur ferme la géométrie sans obtenir la pression.",
+      "Air mesuré au débitmètre trop élevé pour la pression obtenue (comparé à la référence) : l'air passe par le débitmètre puis s'échappe par la fuite. Le calculateur injecte en conséquence, d'où la fumée noire.",
+      "Mode dégradé déclenché pendant l'essai, code P0299. Ralenti et 2500 tr/min à vide quasi normaux."
+    ],
+    "confirm_test": "Mettre le circuit de suralimentation sous pression (1 à 1,5 bar) ou faire un test fumée, et inspecter durites, échangeur et colliers.",
+    "plausible_alternatives": [
+      "Géométrie variable du turbo grippée ouverte",
+      "Électrovanne / dépression de commande du turbo défaillante"
+    ]
+  },
+  "case_03": {
+    "fault_key": "ect_stuck_low",
+    "fault_fr": "Sonde de température de liquide de refroidissement défaillante (reste figée vers 11 °C)",
+    "part": "Sonde de température moteur",
+    "key_evidence": [
+      "Température liquide figée vers 11,5 °C sur tout l'enregistrement, alors que l'échappement dépasse 500 °C et que le carburant est vers 40 °C.",
+      "Le calculateur applique une stratégie moteur froid : consigne de ralenti 920 tr/min, EGR coupée, débit au ralenti majoré.",
+      "Estimation de charge FAP plus haute que la normale (régénérations inhibées sur moteur « froid »).",
+      "Pas de code : la valeur reste dans la plage plausible du capteur."
+    ],
+    "confirm_test": "Comparer la température lue à la température réelle (thermomètre infrarouge sur le boîtier de sortie d'eau), mesurer la résistance de la sonde.",
+    "plausible_alternatives": [
+      "Faisceau / connecteur de la sonde",
+      "Thermostat bloqué ouvert (mais la température resterait variable, pas figée)"
+    ]
+  },
+  "case_04": {
+    "fault_key": "egr_stuck_open",
+    "fault_fr": "Vanne EGR encrassée, bloquée ouverte à environ 32%",
+    "part": "Vanne EGR",
+    "key_evidence": [
+      "Position EGR figée vers 32% alors que la commande descend à 0% en pleine charge (et monte vers 44% au ralenti sans que la vanne suive).",
+      "Air mesuré très inférieur à la consigne en pleine charge et à 2500 tr/min.",
+      "Débit injecté fortement limité, suralimentation un peu basse et commande turbo haute : moins d'énergie à l'échappement.",
+      "Mode dégradé possible, code EGR intermittent."
+    ],
+    "confirm_test": "Test actionneur de la vanne EGR à l'outil de diagnostic (position commandée vs recopie), dépose et contrôle visuel de l'encrassement.",
+    "plausible_alternatives": [
+      "Débitmètre d'air défaillant",
+      "Fuite de suralimentation"
+    ]
+  },
+  "case_05": {
+    "fault_key": "injector_leakoff_cyl2",
+    "fault_fr": "Injecteur n°2 avec fuite de retour excessive",
+    "part": "Injecteur cylindre 2",
+    "key_evidence": [
+      "Pression rail mesurée sous la consigne à toutes les charges (environ -16% au ralenti, plafonnée vers 1150 bar en pleine charge).",
+      "Commande du régulateur de débit carburant élevée au ralenti et saturée à 100% en pleine charge.",
+      "Correction de débit de l'injecteur 2 nettement plus haute que les autres.",
+      "Mode dégradé déclenché, code P0087."
+    ],
+    "confirm_test": "Test des débits de retour injecteurs en éprouvettes (moteur au ralenti puis au démarreur) : l'injecteur 2 doit renvoyer nettement plus que les autres.",
+    "plausible_alternatives": [
+      "Pompe haute pression fatiguée",
+      "Régulateur de débit carburant défaillant",
+      "Filtre à gazole colmaté / prise d'air basse pression"
+    ]
+  },
+  "case_06": {
+    "fault_key": "dpf_clogged",
+    "fault_fr": "Filtre à particules colmaté (régénérations non abouties, usage urbain)",
+    "part": "Filtre à particules",
+    "key_evidence": [
+      "Pression différentielle FAP environ trois fois supérieure à la normale à tous les régimes.",
+      "Estimation de charge en suies à 100%.",
+      "Mode dégradé actif pendant tout l'essai routier, code P2463.",
+      "Suralimentation, air et pression rail conformes à leurs consignes."
+    ],
+    "confirm_test": "Contrôler le capteur de pression différentielle et ses tuyaux, vérifier le niveau d'additif FAP, lancer une régénération forcée à l'outil puis recontrôler la pression différentielle.",
+    "plausible_alternatives": [
+      "Capteur de pression différentielle ou tuyau de prise de pression défectueux",
+      "Manque d'additif FAP"
+    ]
+  },
+  "case_07": {
+    "fault_key": "vgt_stuck_closed",
+    "fault_fr": "Turbo à géométrie variable grippé (calaminé) en position fermée",
+    "part": "Turbocompresseur (géométrie variable)",
+    "key_evidence": [
+      "Surpression : pression mesurée au-dessus de la consigne, l'écart grandit avec le régime et dépasse 400 mbar vers 2700-2900 tr/min en charge.",
+      "Commande turbo au minimum (environ 8%) sans effet sur la pression.",
+      "Déjà en surpression à 2500 tr/min à vide (environ 1290 mbar pour 1180 de consigne), avec une commande turbo à 8% contre environ 45% sur un moteur sain.",
+      "Mode dégradé déclenché en pleine accélération, code P0234."
+    ],
+    "confirm_test": "Test actionneur turbo à l'outil et contrôle du libre mouvement de la tige de commande de géométrie, puis vérification de l'électrovanne et de la dépression.",
+    "plausible_alternatives": [
+      "Électrovanne de régulation turbo bloquée",
+      "Capteur de pression de suralimentation qui dérive vers le haut"
+    ]
+  },
+  "case_08": {
+    "fault_key": "injector_overdelivery_cyl3",
+    "fault_fr": "Injecteur n°3 qui sur-injecte (usure)",
+    "part": "Injecteur cylindre 3",
+    "key_evidence": [
+      "Correction de débit de l'injecteur 3 vers -3,4 mm3/cp (le calculateur le réduit fortement), les trois autres compensent vers +1.",
+      "Régime de ralenti qui oscille d'environ ±25 tr/min (moteur qui « galope »).",
+      "Le reste (suralimentation, air, rail) est conforme.",
+      "Pas de code défaut tant que la correction reste dans les limites."
+    ],
+    "confirm_test": "Relire les corrections de débit au ralenti moteur chaud, faire un test d'équilibrage, et contrôler l'injecteur 3 au banc ou le permuter avec un autre cylindre.",
+    "plausible_alternatives": [
+      "Joint cuivre d'injecteur 3 non étanche (claquement, calamine)",
+      "Compression faible sur un cylindre"
+    ]
+  },
+  "case_09": {
+    "fault_key": "none",
+    "fault_fr": "Aucun défaut moteur : enregistrement sain",
+    "part": "Aucune pièce à remplacer",
+    "key_evidence": [
+      "Toutes les mesures suivent leurs consignes (suralimentation, air, rail).",
+      "Montée de 1500 à 4000 tr/min en pleine charge dans un temps normal, sans mode dégradé.",
+      "Corrections d'injecteurs dans ±0,5 mm3/cp, pression FAP normale."
+    ],
+    "confirm_test": "Essai comparatif avec un véhicule identique ; vérifier les éléments hors gestion moteur (pression des pneus, freins qui frottent, embrayage qui patine).",
+    "plausible_alternatives": [
+      "Embrayage qui patine",
+      "Frein qui frotte"
+    ]
+  }
+}

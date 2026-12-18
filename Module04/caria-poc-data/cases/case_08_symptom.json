@@ -1,0 +1,14 @@
+{
+  "case_id": "case_08",
+  "vehicle": {
+    "model": "Peugeot 308 SW 1.6 HDi 112",
+    "engine": "DV6C (9HR), 112 ch",
+    "year": 2012,
+    "mileage_km": 205000
+  },
+  "customer_complaint": "Ralenti irrégulier, le moteur « galope » et vibre à l'arrêt. Claquement moteur plus fort qu'avant et un peu de fumée au démarrage à froid.",
+  "when_it_happens": "Surtout au ralenti, moteur chaud.",
+  "dtcs": [],
+  "recording": "case_08_live_data.csv",
+  "test_protocol": "Ralenti moteur chaud, montée et maintien à 2500 tr/min à vide, retour au ralenti, puis essai routier en 3e : stabilisé à 1500 tr/min puis pleine charge jusqu'à 4000 tr/min, puis lever de pied."
+}

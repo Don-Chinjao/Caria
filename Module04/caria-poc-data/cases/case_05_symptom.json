@@ -1,0 +1,20 @@
+{
+  "case_id": "case_05",
+  "vehicle": {
+    "model": "Peugeot 207 1.6 HDi 110 FAP",
+    "engine": "DV6TED4 (9HZ), 110 ch",
+    "year": 2008,
+    "mileage_km": 228000
+  },
+  "customer_complaint": "Démarrage long quand le moteur est chaud (il faut insister au démarreur). Perte de puissance en haut des tours, voyant orange par moments.",
+  "when_it_happens": "Démarrage à chaud ; pleine charge au-delà de 3000 tr/min.",
+  "dtcs": [
+    {
+      "code": "P0087",
+      "description": "Pression rail carburant trop faible",
+      "status": "mémorisé"
+    }
+  ],
+  "recording": "case_05_live_data.csv",
+  "test_protocol": "Ralenti moteur chaud, montée et maintien à 2500 tr/min à vide, retour au ralenti, puis essai routier en 3e : stabilisé à 1500 tr/min puis pleine charge jusqu'à 4000 tr/min, puis lever de pied."
+}

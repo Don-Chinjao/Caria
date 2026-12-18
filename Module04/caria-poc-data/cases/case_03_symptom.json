@@ -1,0 +1,14 @@
+{
+  "case_id": "case_03",
+  "vehicle": {
+    "model": "Peugeot Partner 1.6 HDi 112",
+    "engine": "DV6C (9HR), 112 ch",
+    "year": 2013,
+    "mileage_km": 162000
+  },
+  "customer_complaint": "L'aiguille de température reste en bas même après un long trajet, alors que le chauffage souffle chaud. Consommation en hausse et ralenti un peu plus haut que d'habitude.",
+  "when_it_happens": "Permanent, moteur chaud.",
+  "dtcs": [],
+  "recording": "case_03_live_data.csv",
+  "test_protocol": "Ralenti moteur chaud, montée et maintien à 2500 tr/min à vide, retour au ralenti, puis essai routier en 3e : stabilisé à 1500 tr/min puis pleine charge jusqu'à 4000 tr/min, puis lever de pied."
+}

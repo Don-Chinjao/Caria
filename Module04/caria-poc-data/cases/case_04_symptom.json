@@ -1,0 +1,20 @@
+{
+  "case_id": "case_04",
+  "vehicle": {
+    "model": "Citroën Berlingo 1.6 HDi 110",
+    "engine": "DV6TED4 (9HZ), 110 ch",
+    "year": 2010,
+    "mileage_km": 241000
+  },
+  "customer_complaint": "Gros nuage de fumée noire à l'accélération et manque de reprise. Le moteur « s'étouffe » quand on appuie fort.",
+  "when_it_happens": "En accélération, moteur chaud.",
+  "dtcs": [
+    {
+      "code": "P0400",
+      "description": "Système de recirculation des gaz (EGR), dysfonctionnement",
+      "status": "intermittent"
+    }
+  ],
+  "recording": "case_04_live_data.csv",
+  "test_protocol": "Ralenti moteur chaud, montée et maintien à 2500 tr/min à vide, retour au ralenti, puis essai routier en 3e : stabilisé à 1500 tr/min puis pleine charge jusqu'à 4000 tr/min, puis lever de pied."
+}

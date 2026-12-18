@@ -1,0 +1,14 @@
+{
+  "case_id": "case_01",
+  "vehicle": {
+    "model": "Peugeot 308 1.6 HDi 110 FAP",
+    "engine": "DV6TED4 (9HZ), 110 ch",
+    "year": 2009,
+    "mileage_km": 214000
+  },
+  "customer_complaint": "Le client trouve que la voiture « n'avance plus », surtout en côte et pour doubler. Pas de fumée, pas de voyant. Le problème s'est installé progressivement depuis quelques mois.",
+  "when_it_happens": "Permanent, plus marqué sous forte charge.",
+  "dtcs": [],
+  "recording": "case_01_live_data.csv",
+  "test_protocol": "Ralenti moteur chaud, montée et maintien à 2500 tr/min à vide, retour au ralenti, puis essai routier en 3e : stabilisé à 1500 tr/min puis pleine charge jusqu'à 4000 tr/min, puis lever de pied."
+}

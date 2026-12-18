@@ -1,0 +1,20 @@
+{
+  "case_id": "case_07",
+  "vehicle": {
+    "model": "Citroën C4 Picasso 1.6 HDi 112",
+    "engine": "DV6C (9HR), 112 ch",
+    "year": 2011,
+    "mileage_km": 198000
+  },
+  "customer_complaint": "À-coups puis perte de puissance brutale en pleine accélération vers 3000 tr/min, voyant moteur. Tout rentre dans l'ordre après avoir coupé et remis le contact.",
+  "when_it_happens": "Accélération à fond, surtout en 3e et 4e.",
+  "dtcs": [
+    {
+      "code": "P0234",
+      "description": "Surpression de suralimentation",
+      "status": "mémorisé"
+    }
+  ],
+  "recording": "case_07_live_data.csv",
+  "test_protocol": "Ralenti moteur chaud, montée et maintien à 2500 tr/min à vide, retour au ralenti, puis essai routier en 3e : stabilisé à 1500 tr/min puis pleine charge jusqu'à 4000 tr/min, puis lever de pied."
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "case_09",
+  "vehicle": {
+    "model": "Citroën C3 1.6 HDi 110",
+    "engine": "DV6TED4 (9HZ), 110 ch",
+    "year": 2010,
+    "mileage_km": 154000
+  },
+  "customer_complaint": "Le client trouve que la voiture manque de reprise depuis qu'il a essayé celle de son beau-frère. Pas de voyant, pas de fumée, pas de bruit particulier.",
+  "when_it_happens": "Impression générale du client, rien de précis.",
+  "dtcs": [],
+  "recording": "case_09_live_data.csv",
+  "test_protocol": "Ralenti moteur chaud, montée et maintien à 2500 tr/min à vide, retour au ralenti, puis essai routier en 3e : stabilisé à 1500 tr/min puis pleine charge jusqu'à 4000 tr/min, puis lever de pied."
+}
